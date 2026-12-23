@@ -1,6 +1,6 @@
 cask "yes-sessions" do
-  version "11.12.1"
-  sha256 "293128b68c94de272d869b192f4e5b4485501e22d13129923cab3fcddb5a9b28"
+  version "11.12.2"
+  sha256 "bf3d91433e13c4fb313e5b8dd6ab8712c2252af23192b0a668d8f6c23fb20867"
 
   url "https://github.com/KrabsWong/homebrew-yes-sessions/releases/download/v#{version}/Yes-Sessions-#{version}-arm64.dmg"
   name "Yes Sessions"
